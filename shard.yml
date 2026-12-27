@@ -1,0 +1,10 @@
+name: ara5164
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Playful Virtual Reality Curator — playful virtual reality curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5164, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5164:
+    main: src/main.cr
